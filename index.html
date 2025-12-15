@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact Environnemental des Trottinettes Électriques</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dbeafe 100%);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-icon {
+            width: 80px;
+            height: 80px;
+            background: #d1fae5;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            font-size: 40px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #065f46;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 2rem;
+            color: #1e40af;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            color: #1f2937;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #4b5563;
+            max-width: 900px;
+            margin: 0 auto 40px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 50px;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .stat-icon {
+            font-size: 35px;
+        }
+
+        .stat-value {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #1f2937;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+
+        /* Section */
+        section {
+            padding: 80px 20px;
+        }
+
+        .bg-gray {
+            background: #f9fafb;
+        }
+
+        .bg-white {
+            background: #fff;
+        }
+
+        /* Lifecycle Cards */
+        .lifecycle-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .lifecycle-card {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s;
+        }
+
+        .lifecycle-card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .impact-badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 15px;
+        }
+
+        .impact-high {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+
+        .impact-medium {
+            background: #fed7aa;
+            color: #9a3412;
+        }
+
+        .impact-low {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        /* Chart */
+        .chart-container {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            margin-top: 40px;
+        }
+
+        .bar-chart {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            height: 400px;
+            padding: 20px 0;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .bar {
+            flex: 1;
+            max-width: 150px;
+            margin: 0 10px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .bar-fill {
+            width: 100%;
+            background: linear-gradient(to top, #3b82f6, #60a5fa);
+            border-radius: 8px 8px 0 0;
+            position: relative;
+            transition: all 0.5s;
+        }
+
+        .bar-value {
+            position: absolute;
+            top: -30px;
+            font-weight: bold;
+            color: #1f2937;
+        }
+
+        .bar-label {
+            margin-top: 10px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #6b7280;
+            line-height: 1.3;
+        }
+
+        /* Info boxes */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .info-box {
+            border-radius: 12px;
+            padding: 25px;
+            border: 2px solid;
+        }
+
+        .info-box.success {
+            background: #f0fdf4;
+            border-color: #86efac;
+        }
+
+        .info-box.warning {
+            background: #fffbeb;
+            border-color: #fcd34d;
+        }
+
+        .info-box.info {
+            background: #eff6ff;
+            border-color: #93c5fd;
+        }
+
+        .info-box.danger {
+            background: #fef2f2;
+            border-color: #fca5a5;
+        }
+
+        .info-title {
+            font-weight: 600;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        /* Battery Section */
+        .battery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .battery-card {
+            border-radius: 12px;
+            padding: 40px;
+            border: 3px solid;
+        }
+
+        .battery-card.problems {
+            background: #fef2f2;
+            border-color: #fca5a5;
+        }
+
+        .battery-card.solutions {
+            background: #f0fdf4;
+            border-color: #86efac;
+        }
+
+        .battery-card ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .battery-card li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .battery-card li::before {
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+
+        .problems li::before {
+            content: "•";
+            color: #dc2626;
+        }
+
+        .solutions li::before {
+            content: "✓";
+            color: #16a34a;
+        }
+
+        /* Pie Chart */
+        .pie-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .pie-chart {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: conic-gradient(
+                #ef4444 0deg 144deg,
+                #f97316 144deg 234deg,
+                #f59e0b 234deg 306deg,
+                #10b981 306deg 360deg
+            );
+            position: relative;
+        }
+
+        .pie-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+        }
+
+        .pie-legend {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+
+        /* City Map */
+        .map-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .map-container {
+            background: linear-gradient(135deg, #dbeafe 0%, #d1fae5 100%);
+            border-radius: 12px;
+            padding: 60px;
+            position: relative;
+            min-height: 500px;
+        }
+
+        .city-marker {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: transform 0.3s;
+            animation: pulse 2s infinite;
+        }
+
+        .city-marker:hover {
+            transform: scale(1.5);
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .city-marker.good { background: #10b981; }
+        .city-marker.medium { background: #f59e0b; }
+        .city-marker.bad { background: #ef4444; }
+
+        .city-label {
+            position: absolute;
+            top: 25px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: white;
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            white-space: nowrap;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .city-details {
+            background: white;
+            border: 3px solid #818cf8;
+            border-radius: 12px;
+            padding: 30px;
+            position: sticky;
+            top: 20px;
+        }
+
+        .city-details.empty {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 400px;
+            color: #9ca3af;
+            border-style: dashed;
+        }
+
+        /* Calculator */
+        .calculator {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #374151;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #3b82f6;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        button:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+
+        .results {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid #e5e7eb;
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .result-card {
+            border-radius: 12px;
+            padding: 20px;
+            border: 2px solid;
+        }
+
+        /* Quiz */
+        .quiz-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.07);
+        }
+
+        .progress-bar {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 30px;
+        }
+
+        .progress-segment {
+            flex: 1;
+            height: 8px;
+            background: #e5e7eb;
+            border-radius: 4px;
+        }
+
+        .progress-segment.completed {
+            background: #10b981;
+        }
+
+        .progress-segment.current {
+            background: #8b5cf6;
+        }
+
+        .quiz-options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .quiz-option {
+            padding: 20px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+        }
+
+        .quiz-option:hover:not(.disabled) {
+            border-color: #8b5cf6;
+            background: #f5f3ff;
+        }
+
+        .quiz-option.selected {
+            border-color: #8b5cf6;
+            background: #f5f3ff;
+        }
+
+        .quiz-option.correct {
+            border-color: #10b981;
+            background: #f0fdf4;
+        }
+
+        .quiz-option.incorrect {
+            border-color: #ef4444;
+            background: #fef2f2;
+        }
+
+        .quiz-option.disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .explanation {
+            background: #eff6ff;
+            border: 2px solid #93c5fd;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .quiz-score {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        .score-circle.excellent {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .score-circle.good {
+            background: #fed7aa;
+            color: #9a3412;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.5rem; }
+            .stats { flex-direction: column; gap: 30px; }
+            .map-grid { grid-template-columns: 1fr; }
+            .battery-grid { grid-template-columns: 1fr; }
+            .bar-chart { flex-wrap: wrap; height: auto; }
+            .pie-container { flex-direction: column; }
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #6b7280;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .key-numbers {
+            background: #f3f4f6;
+            border-radius: 12px;
+            padding: 40px;
+            margin-top: 50px;
+        }
+
+        .numbers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .number-item {
+            text-align: center;
+        }
+
+        .number-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #3b82f6;
+            margin-bottom: 10px;
+        }
+
+        .number-label {
+            font-size: 0.9rem;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-icon">🌱</div>
+            <h1>Impact Environnemental des Trottinettes Électriques</h1>
+            <p>Les trottinettes électriques réduisent-elles vraiment la pollution en ville ou créent-elles de nouveaux problèmes environnementaux ?</p>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-icon">🛴</div>
+                    <div>
+                        <div class="stat-value">15-20 g CO₂/km</div>
+                        <div class="stat-label">Trottinette électrique</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">🔋</div>
+                    <div>
+                        <div class="stat-value">2-3 ans</div>
+                        <div class="stat-label">Durée de vie moyenne</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifecycle Section -->
+    <section class="bg-white">
+        <div class="container">
+            <h2>Cycle de vie d'une trottinette électrique</h2>
+            <p class="section-subtitle">Analyse complète depuis l'extraction des matières premières jusqu'au recyclage</p>
+            
+            <div class="lifecycle-grid">
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #fee2e2;">🏭</div>
+                    <h3>Extraction & Fabrication</h3>
+                    <p>Extraction du lithium, aluminium et terres rares. Production en Asie avec fort impact carbone.</p>
+                    <span class="impact-badge impact-high">Impact: Élevé</span>
+                </div>
+                
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #fed7aa;">🚚</div>
+                    <h3>Transport</h3>
+                    <p>Acheminement depuis les usines vers les villes. Transport maritime et routier.</p>
+                    <span class="impact-badge impact-medium">Impact: Moyen</span>
+                </div>
+                
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #fef3c7;">⚡</div>
+                    <h3>Utilisation</h3>
+                    <p>Recharge électrique quotidienne. Impact dépend de la source d'énergie (renouvelable ou non).</p>
+                    <span class="impact-badge impact-low">Impact: Faible</span>
+                </div>
+                
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #fee2e2;">♻️</div>
+                    <h3>Fin de vie</h3>
+                    <p>Recyclage des batteries et matériaux. Actuellement, seulement 5% des batteries sont recyclées.</p>
+                    <span class="impact-badge impact-high">Impact: Élevé</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Chart -->
+    <section class="bg-gray">
+        <div class="container">
+            <h2>Comparaison des émissions de CO₂</h2>
+            <p class="section-subtitle">Grammes de CO₂ émis par kilomètre parcouru</p>
+            
+            <div class="chart-container">
+                <div class="bar-chart">
+                    <div class="bar">
+                        <div class="bar-value">18 g</div>
+                        <div class="bar-fill" style="height: 9%;"></div>
+                        <div class="bar-label">Trottinette électrique</div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-value">5 g</div>
+                        <div class="bar-fill" style="height: 3%; background: linear-gradient(to top, #10b981, #34d399);"></div>
+                        <div class="bar-label">Vélo classique</div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-value">45 g</div>
+                        <div class="bar-fill" style="height: 23%; background: linear-gradient(to top, #f59e0b, #fbbf24);"></div>
+                        <div class="bar-label">Transports en commun</div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-value">85 g</div>
+                        <div class="bar-fill" style="height: 44%; background: linear-gradient(to top, #ef4444, #f87171);"></div>
+                        <div class="bar-label">Scooter thermique</div>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-value">192 g</div>
+                        <div class="bar-fill" style="height: 100%; background: linear-gradient(to top, #dc2626, #ef4444);"></div>
+                        <div class="bar-label">Voiture</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-box success">
+                    <div class="info-title" style="color: #065f46;">✓ Meilleur que la voiture</div>
+                    <p>La trottinette émet <strong>90% moins de CO₂</strong> qu'une voiture individuelle</p>
+                </div>
+                <div class="info-box warning">
+                    <div class="info-title" style="color: #92400e;">⚠ Plus polluant que le vélo</div>
+                    <p>Le vélo reste le champion avec seulement <strong>5g CO₂/km</strong></p>
+                </div>
+                <div class="info-box info">
+                    <div class="info-title" style="color: #1e40af;">ℹ Contexte important</div>
+                    <p>L'impact dépend de la <strong>source d'électricité</strong> et de la durée de vie</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Battery Impact -->
+    <section class="bg-white">
+        <div class="container">
+            <h2>Les batteries : un vrai problème écologique</h2>
+            <p class="section-subtitle">Les batteries au lithium représentent l'impact environnemental le plus important des trottinettes</p>
+            
+            <div class="battery-grid">
+                <div class="battery-card problems">
+                    <h3 style="color: #991b1b;">⚠️ Problèmes majeurs</h3>
+                    <ul>
+                        <li><strong>Extraction du lithium :</strong> Consomme énormément d'eau (500 000 litres par tonne) et détruit les écosystèmes</li>
+                        <li><strong>Durée de vie courte :</strong> 2-3 ans en moyenne, seulement 500-1000 cycles de charge</li>
+                        <li><strong>Recyclage insuffisant :</strong> Seulement 5% des batteries lithium-ion sont recyclées</li>
+                        <li><strong>Risques d'incendie :</strong> Les batteries endommagées peuvent s'enflammer</li>
+                    </ul>
+                </div>
+
+                <div class="battery-card solutions">
+                    <h3 style="color: #065f46;">💡 Solutions possibles</h3>
+                    <ul>
+                        <li><strong>Batteries amovibles :</strong> Faciliter le remplacement et la maintenance</li>
+                        <li><strong>Seconde vie :</strong> Réutiliser les batteries à 80% de capacité pour d'autres usages</li>
+                        <li><strong>Améliorer le recyclage :</strong> Développer des filières de récupération du lithium</li>
+                        <li><strong>Technologies alternatives :</strong> Rechercher des batteries sans lithium</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="key-numbers">
+                <h3 style="text-align: center;">🔋 Chiffres clés</h3>
+                <div class="numbers-grid">
+                    <div class="number-item">
+                        <div class="number-value">15 kg</div>
+                        <div class="number-label">Poids moyen d'une batterie</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value">50%</div>
+                        <div class="number-label">Part de l'impact carbone total</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value">3-5h</div>
+                        <div class="number-label">Temps de recharge complet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Usage -->
+    <section class="bg-gray">
+        <div class="container">
+            <h2>Usage réel en ville</h2>
+            <p class="section-subtitle">Quel mode de transport la trottinette remplace-t-elle vraiment ?</p>
+            
+            <div class="pie-container">
+                <div>
+                    <h3 style="text-align: center; margin-bottom: 30px;">Ce que remplace la trottinette</h3>
+                    <div class="pie-chart">
+                        <div class="pie-center"></div>
+                    </div>
+                </div>
+                
+                <div class="pie-legend">
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #ef4444;"></div>
+                        <span><strong>40%</strong> Remplace la marche</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #f97316;"></div>
+                        <span><strong>25%</strong> Remplace le vélo</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #f59e0b;"></div>
+                        <span><strong>20%</strong> Remplace les transports en commun</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color" style="background: #10b981;"></div>
+                        <span><strong>15%</strong> Remplace la voiture</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-grid" style="margin-top: 50px;">
+                <div class="info-box danger">
+                    <div class="info-title" style="color: #991b1b;">⚠ Problème principal</div>
+                    <p><strong>40% remplacent la marche</strong> - Ces trajets courts auraient pu être faits à pied, donc impact environnemental négatif</p>
+                </div>
+                <div class="info-box success">
+                    <div class="info-title" style="color: #065f46;">✓ Impact positif</div>
+                    <p><strong>15% remplacent la voiture</strong> - C'est seulement dans ce cas que la trottinette a un réel bénéfice écologique</p>
+                </div>
+            </div>
+
+            <div class="key-numbers" style="margin-top: 50px;">
+                <div class="numbers-grid">
+                    <div class="number-item">
+                        <div class="number-value">2,5 km</div>
+                        <div class="number-label">Distance moyenne par trajet</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value">4-5×</div>
+                        <div class="number-label">Trajets par jour (location)</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value">18 mois</div>
+                        <div class="number-label">Durée de vie (libre-service)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- City Map -->
+    <section class="bg-white">
+        <div class="container">
+            <h2>🗺️ Carte interactive : Usage en Europe</h2>
+            <p class="section-subtitle">Cliquez sur une ville pour voir les détails d'utilisation des trottinettes</p>
+            
+            <div class="map-grid">
+                <div class="map-container" id="mapContainer">
+                    <div class="city-marker good" data-city="copenhagen" style="top: 28%; left: 51%;">
+                        <div class="city-label">Copenhague</div>
+                    </div>
+                    <div class="city-marker good" data-city="london" style="top: 33%; left: 46%;">
+                        <div class="city-label">Londres</div>
+                    </div>
+                    <div class="city-marker medium" data-city="berlin" style="top: 32%; left: 52%;">
+                        <div class="city-label">Berlin</div>
+                    </div>
+                    <div class="city-marker medium" data-city="paris" style="top: 35%; left: 48%;">
+                        <div class="city-label">Paris</div>
+                    </div>
+                    <div class="city-marker medium" data-city="barcelona" style="top: 44%; left: 48%;">
+                        <div class="city-label">Barcelone</div>
+                    </div>
+                    <div class="city-marker bad" data-city="madrid" style="top: 42%; left: 46%;">
+                        <div class="city-label">Madrid</div>
+                    </div>
+
+                    <!-- Legend -->
+                    <div style="position: absolute; bottom: 20px; left: 20px; background: white; border-radius: 8px; padding: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                        <div style="font-weight: 600; margin-bottom: 10px; font-size: 0.9rem;">Impact écologique</div>
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                            <div style="width: 12px; height: 12px; background: #10b981; border-radius: 50%;"></div>
+                            <span style="font-size: 0.8rem;">Bon</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                            <div style="width: 12px; height: 12px; background: #f59e0b; border-radius: 50%;"></div>
+                            <span style="font-size: 0.8rem;">Moyen</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <div style="width: 12px; height: 12px; background: #ef4444; border-radius: 50%;"></div>
+                            <span style="font-size: 0.8rem;">Faible</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="city-details empty" id="cityDetails">
+                    <div>
+                        <div style="font-size: 3rem; margin-bottom: 15px;">🗺️</div>
+                        <p>Sélectionnez une ville sur la carte pour voir les statistiques d'utilisation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carbon Calculator -->
+    <section class="bg-gray" style="background: linear-gradient(135deg, #dbeafe 0%, #cffafe 100%);">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <div style="display: inline-flex; width: 80px; height: 80px; background: #dbeafe; border-radius: 50%; align-items: center; justify-content: center; font-size: 40px; margin-bottom: 20px;">🧮</div>
+                <h2>Calculateur d'empreinte carbone</h2>
+                <p class="section-subtitle">Calculez combien de CO₂ vous pourriez économiser en utilisant une trottinette électrique</p>
+            </div>
+            
+            <div class="calculator">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="distance">Distance par trajet (km)</label>
+                        <input type="number" id="distance" value="5" min="0" step="0.5">
+                    </div>
+                    <div class="form-group">
+                        <label for="frequency">Trajets par semaine</label>
+                        <input type="number" id="frequency" value="5" min="0" step="1">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="transport">Moyen de transport actuel</label>
+                    <select id="transport">
+                        <option value="car">🚗 Voiture</option>
+                        <option value="bus">🚌 Bus</option>
+                        <option value="bike">🚴 Vélo</option>
+                        <option value="walk">🚶 Marche</option>
+                    </select>
+                </div>
+                
+                <button onclick="calculateCarbon()">Calculer l'impact</button>
+                
+                <div id="calculatorResults" class="results hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions -->
+    <section class="bg-white">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <div style="display: inline-flex; width: 80px; height: 80px; background: #fef3c7; border-radius: 50%; align-items: center; justify-content: center; font-size: 40px; margin-bottom: 20px;">💡</div>
+                <h2>Solutions et améliorations</h2>
+                <p class="section-subtitle">Comment rendre les trottinettes électriques réellement écologiques ?</p>
+            </div>
+            
+            <div class="lifecycle-grid">
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #dbeafe;">🔧</div>
+                    <h3>Allonger la durée de vie</h3>
+                    <ul style="list-style: none; margin-top: 15px; font-size: 0.95rem;">
+                        <li style="margin-bottom: 10px;">✓ Concevoir des trottinettes plus robustes</li>
+                        <li style="margin-bottom: 10px;">✓ Réseau de maintenance</li>
+                        <li style="margin-bottom: 10px;">✓ Matériaux durables</li>
+                        <li>✓ Pièces standardisées</li>
+                    </ul>
+                </div>
+
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #fef3c7;">☀️</div>
+                    <h3>Énergies renouvelables</h3>
+                    <ul style="list-style: none; margin-top: 15px; font-size: 0.95rem;">
+                        <li style="margin-bottom: 10px;">✓ Stations de recharge solaires</li>
+                        <li style="margin-bottom: 10px;">✓ Électricité 100% renouvelable</li>
+                        <li style="margin-bottom: 10px;">✓ Optimiser la consommation</li>
+                        <li>✓ Batteries plus efficaces</li>
+                    </ul>
+                </div>
+
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #d1fae5;">📚</div>
+                    <h3>Sensibilisation</h3>
+                    <ul style="list-style: none; margin-top: 15px; font-size: 0.95rem;">
+                        <li style="margin-bottom: 10px;">✓ Éduquer les utilisateurs</li>
+                        <li style="margin-bottom: 10px;">✓ Promouvoir le remplacement de la voiture</li>
+                        <li style="margin-bottom: 10px;">✓ Encourager l'entretien</li>
+                        <li>✓ Informer sur l'impact réel</li>
+                    </ul>
+                </div>
+
+                <div class="lifecycle-card">
+                    <div class="card-icon" style="background: #e0e7ff;">⚖️</div>
+                    <h3>Réglementation</h3>
+                    <ul style="list-style: none; margin-top: 15px; font-size: 0.95rem;">
+                        <li style="margin-bottom: 10px;">✓ Normes de durabilité</li>
+                        <li style="margin-bottom: 10px;">✓ Taxe sur batteries non recyclées</li>
+                        <li style="margin-bottom: 10px;">✓ Obliger le recyclage</li>
+                        <li>✓ Limiter le nombre en ville</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="background: linear-gradient(135deg, #f0fdf4 0%, #dbeafe 100%); border-radius: 12px; padding: 40px; margin-top: 50px; border: 2px solid #86efac;">
+                <h3 style="text-align: center; margin-bottom: 30px;">🎯 Objectifs à atteindre</h3>
+                <div class="numbers-grid">
+                    <div class="number-item">
+                        <div class="number-value" style="color: #16a34a;">5 ans</div>
+                        <div class="number-label">Durée de vie minimum à viser</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value" style="color: #3b82f6;">90%</div>
+                        <div class="number-label">Taux de recyclage des batteries</div>
+                    </div>
+                    <div class="number-item">
+                        <div class="number-value" style="color: #f59e0b;">-50%</div>
+                        <div class="number-label">Réduction de l'empreinte carbone</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz -->
+    <section class="bg-gray" style="background: #faf5ff;">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <div style="display: inline-flex; width: 80px; height: 80px; background: #e9d5ff; border-radius: 50%; align-items: center; justify-content: center; font-size: 40px; margin-bottom: 20px;">❓</div>
+                <h2 style="color: #6b21a8;">Quiz : Testez vos connaissances</h2>
+                <p class="section-subtitle" id="quizProgress">Question 1 sur 5</p>
+            </div>
+            
+            <div class="quiz-container" id="quizContainer"></div>
+        </div>
+    </section>
+
+    <!-- Conclusion -->
+    <section style="padding: 80px 20px; background: linear-gradient(135deg, #dbeafe 0%, #d1fae5 100%);">
+        <div class="container" style="max-width: 900px;">
+            <h2>Conclusion du projet</h2>
+            
+            <div style="background: white; border-radius: 12px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-top: 40px;">
+                <p style="margin-bottom: 30px; line-height: 1.8;">
+                    Les trottinettes électriques peuvent réduire l'empreinte carbone si elles <strong>remplacent la voiture</strong> et si leur <strong>durée de vie est suffisamment longue</strong> (au moins 3-5 ans). Cependant, la réalité actuelle montre des limites importantes.
+                </p>
+
+                <div style="margin-bottom: 30px;">
+                    <div style="display: flex; gap: 15px; align-items: start; margin-bottom: 20px;">
+                        <div style="font-size: 24px; color: #16a34a;">✓</div>
+                        <div>
+                            <h3 style="color: #065f46; margin-bottom: 10px;">Avantages écologiques</h3>
+                            <ul style="margin-left: 20px; line-height: 1.8;">
+                                <li>Émissions 10× inférieures à une voiture (18 vs 192g CO₂/km)</li>
+                                <li>Pas d'émissions directes lors de l'utilisation</li>
+                                <li>Réduit la congestion urbaine si bien utilisées</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; align-items: start; margin-bottom: 20px;">
+                        <div style="font-size: 24px; color: #dc2626;">✗</div>
+                        <div>
+                            <h3 style="color: #991b1b; margin-bottom: 10px;">Problèmes environnementaux</h3>
+                            <ul style="margin-left: 20px; line-height: 1.8;">
+                                <li>Batteries au lithium : extraction polluante, durée de vie courte (2-3 ans)</li>
+                                <li>Taux de recyclage très faible (5% seulement)</li>
+                                <li>40% des trajets remplacent la marche (impact négatif)</li>
+                                <li>Durée de vie des trottinettes en location : seulement 18 mois</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 15px; align-items: start;">
+                        <div style="font-size: 24px; color: #f59e0b;">⚠</div>
+                        <div>
+                            <h3 style="color: #92400e; margin-bottom: 10px;">Conditions pour être écologique</h3>
+                            <ul style="margin-left: 20px; line-height: 1.8;">
+                                <li>Doit remplacer des trajets en voiture uniquement</li>
+                                <li>Durée de vie minimum de 5 ans</li>
+                                <li>Recharge avec électricité renouvelable</li>
+                                <li>Recyclage efficace des batteries (objectif : 90%)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: #1e40af; color: white; border-radius: 12px; padding: 30px; text-align: center;">
+                    <p style="font-size: 1.2rem; line-height: 1.7;">
+                        <strong>Verdict :</strong> Les trottinettes électriques <em>peuvent</em> être écologiques, mais une <strong>mauvaise gestion des batteries</strong> et un <strong>usage inadapté</strong> limitent actuellement leurs bénéfices environnementaux.
+                    </p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center; color: #6b7280;">
+                <p>Un projet éducatif pour mieux comprendre l'impact environnemental de nos choix de mobilité urbaine 🌱</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // City Map Interaction
+        const cityData = {
+            paris: {
+                name: "Paris",
+                country: "France",
+                scooters: "15 000",
+                dailyTrips: "75 000",
+                avgLifespan: "18 mois",
+                impact: "moyen",
+                details: "15 000 trottinettes, 40% remplacent la marche",
+                color: "#f59e0b"
+            },
+            berlin: {
+                name: "Berlin",
+                country: "Allemagne",
+                scooters: "12 000",
+                dailyTrips: "60 000",
+                avgLifespan: "20 mois",
+                impact: "moyen",
+                details: "Bonne infrastructure cyclable, 25% remplacent le vélo",
+                color: "#f59e0b"
+            },
+            madrid: {
+                name: "Madrid",
+                country: "Espagne",
+                scooters: "10 000",
+                dailyTrips: "45 000",
+                avgLifespan: "16 mois",
+                impact: "faible",
+                details: "Usage principalement touristique",
+                color: "#ef4444"
+            },
+            london: {
+                name: "Londres",
+                country: "Royaume-Uni",
+                scooters: "8 000",
+                dailyTrips: "35 000",
+                avgLifespan: "22 mois",
+                impact: "bon",
+                details: "Réglementation stricte, meilleure durabilité",
+                color: "#10b981"
+            },
+            copenhagen: {
+                name: "Copenhague",
+                country: "Danemark",
+                scooters: "3 000",
+                dailyTrips: "12 000",
+                avgLifespan: "24 mois",
+                impact: "bon",
+                details: "Ville très cyclable, usage limité mais efficace",
+                color: "#10b981"
+            },
+            barcelona: {
+                name: "Barcelone",
+                country: "Espagne",
+                scooters: "9 000",
+                dailyTrips: "40 000",
+                avgLifespan: "17 mois",
+                impact: "moyen",
+                details: "Forte adoption, mais problème de durabilité",
+                color: "#f59e0b"
+            }
+        };
+
+        document.querySelectorAll('.city-marker').forEach(marker => {
+            marker.addEventListener('click', function() {
+                const cityId = this.dataset.city;
+                const city = cityData[cityId];
+                
+                const detailsDiv = document.getElementById('cityDetails');
+                detailsDiv.className = 'city-details';
+                detailsDiv.innerHTML = `
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <h3>${city.name}</h3>
+                        <div style="background: ${city.color}; color: white; padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: 600;">
+                            ${city.impact}
+                        </div>
+                    </div>
+                    <div style="color: #6b7280; margin-bottom: 30px;">${city.country}</div>
+                    
+                    <div style="display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px;">
+                        <div style="background: #f9fafb; padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 0.75rem; color: #6b7280; margin-bottom: 5px;">Nombre de trottinettes</div>
+                            <div style="font-size: 1.8rem; color: #6366f1; font-weight: bold;">${city.scooters}</div>
+                        </div>
+                        <div style="background: #f9fafb; padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 0.75rem; color: #6b7280; margin-bottom: 5px;">Trajets quotidiens</div>
+                            <div style="font-size: 1.8rem; color: #6366f1; font-weight: bold;">${city.dailyTrips}</div>
+                        </div>
+                        <div style="background: #f9fafb; padding: 20px; border-radius: 8px;">
+                            <div style="font-size: 0.75rem; color: #6b7280; margin-bottom: 5px;">Durée de vie moyenne</div>
+                            <div style="font-size: 1.8rem; color: #6366f1; font-weight: bold;">${city.avgLifespan}</div>
+                        </div>
+                    </div>
+                    
+                    <div style="background: #eff6ff; border: 2px solid #93c5fd; border-radius: 8px; padding: 20px;">
+                        <div style="font-size: 0.75rem; color: #1e40af; margin-bottom: 5px;">📍 Détails</div>
+                        <p style="font-size: 0.9rem; color: #374151;">${city.details}</p>
+                    </div>
+                `;
+            });
+        });
+
+        // Carbon Calculator
+        function calculateCarbon() {
+            const distance = parseFloat(document.getElementById('distance').value) || 0;
+            const frequency = parseFloat(document.getElementById('frequency').value) || 0;
+            const transport = document.getElementById('transport').value;
+            
+            const co2Data = {
+                scooter: 18,
+                car: 192,
+                bike: 5,
+                bus: 45,
+                walk: 0
+            };
+            
+            const transportNames = {
+                car: "Voiture",
+                bike: "Vélo",
+                bus: "Bus",
+                walk: "Marche"
+            };
+            
+            const dailyEmissionsCurrent = distance * co2Data[transport] * frequency;
+            const dailyEmissionsScooter = distance * co2Data.scooter * frequency;
+            
+            const yearlyEmissionsCurrent = (dailyEmissionsCurrent * 250) / 1000;
+            const yearlyEmissionsScooter = (dailyEmissionsScooter * 250) / 1000;
+            const savedEmissions = yearlyEmissionsCurrent - yearlyEmissionsScooter;
+            
+            let resultHTML = `
+                <h3 style="margin-bottom: 20px;">Résultats</h3>
+                <div class="result-grid">
+                    <div class="result-card" style="border-color: #fca5a5; background: #fef2f2;">
+                        <div style="font-size: 0.85rem; color: #6b7280; margin-bottom: 5px;">Avec ${transportNames[transport]}</div>
+                        <div style="font-size: 2rem; color: #dc2626; font-weight: bold;">${yearlyEmissionsCurrent.toFixed(1)} kg CO₂</div>
+                        <div style="font-size: 0.75rem; color: #9ca3af; margin-top: 5px;">par an</div>
+                    </div>
+                    <div class="result-card" style="border-color: #93c5fd; background: #eff6ff;">
+                        <div style="font-size: 0.85rem; color: #6b7280; margin-bottom: 5px;">Avec trottinette électrique</div>
+                        <div style="font-size: 2rem; color: #3b82f6; font-weight: bold;">${yearlyEmissionsScooter.toFixed(1)} kg CO₂</div>
+                        <div style="font-size: 0.75rem; color: #9ca3af; margin-top: 5px;">par an</div>
+                    </div>
+                </div>
+            `;
+            
+            if (savedEmissions > 0) {
+                resultHTML += `
+                    <div style="background: #f0fdf4; border: 3px solid #86efac; border-radius: 12px; padding: 30px; text-align: center;">
+                        <div style="color: #065f46; font-weight: 600; margin-bottom: 10px;">✓ Économie annuelle</div>
+                        <div style="font-size: 2.5rem; color: #16a34a; font-weight: bold; margin-bottom: 15px;">${savedEmissions.toFixed(1)} kg</div>
+                        <p style="color: #374151;">
+                            En passant à la trottinette électrique, vous économiseriez <strong>${savedEmissions.toFixed(1)} kg de CO₂ par an</strong>, 
+                            soit l'équivalent de ${(savedEmissions / 2.5).toFixed(0)} arbres plantés ! 🌳
+                        </p>
+                    </div>
+                `;
+            } else if (savedEmissions < 0) {
+                resultHTML += `
+                    <div style="background: #fef2f2; border: 3px solid #fca5a5; border-radius: 12px; padding: 30px; text-align: center;">
+                        <div style="color: #991b1b; font-weight: 600; margin-bottom: 10px;">⚠ Impact négatif</div>
+                        <div style="font-size: 2.5rem; color: #dc2626; font-weight: bold; margin-bottom: 15px;">${Math.abs(savedEmissions).toFixed(1)} kg</div>
+                        <p style="color: #374151;">
+                            La trottinette électrique polluerait <strong>plus</strong> que votre moyen de transport actuel. 
+                            Il est préférable de continuer avec ${transportNames[transport].toLowerCase()} ! 🚴
+                        </p>
+                    </div>
+                `;
+            } else {
+                resultHTML += `
+                    <div style="background: #f9fafb; border: 3px solid #d1d5db; border-radius: 12px; padding: 30px; text-align: center;">
+                        <p style="color: #374151;">L'impact est similaire. Continuez avec votre mode de transport actuel !</p>
+                    </div>
+                `;
+            }
+            
+            resultHTML += `
+                <div style="background: #eff6ff; border: 2px solid #93c5fd; border-radius: 12px; padding: 20px; margin-top: 20px;">
+                    <h4 style="color: #1e40af; font-size: 0.9rem; margin-bottom: 10px;">💡 Rappel important</h4>
+                    <p style="font-size: 0.85rem; color: #374151;">
+                        Ces calculs ne prennent en compte que les émissions d'utilisation. 
+                        L'impact total inclut aussi la fabrication, le transport et le recyclage de la trottinette. 
+                        Pour un réel bénéfice écologique, la trottinette doit être utilisée pendant au moins 3-5 ans.
+                    </p>
+                </div>
+            `;
+            
+            document.getElementById('calculatorResults').innerHTML = resultHTML;
+            document.getElementById('calculatorResults').classList.remove('hidden');
+        }
+
+        // Quiz
+        const quizQuestions = [
+            {
+                question: "Combien de grammes de CO₂ une trottinette électrique émet-elle par kilomètre ?",
+                options: ["5g", "18g", "50g", "100g"],
+                correct: 1,
+                explanation: "Une trottinette électrique émet environ 18g de CO₂/km, ce qui est bien moins qu'une voiture (192g) mais plus qu'un vélo (5g)."
+            },
+            {
+                question: "Quelle est la durée de vie moyenne d'une trottinette en libre-service ?",
+                options: ["6 mois", "18 mois", "3 ans", "5 ans"],
+                correct: 1,
+                explanation: "Les trottinettes en libre-service ont une durée de vie de seulement 18 mois en moyenne, contre 3-5 ans pour un usage privé."
+            },
+            {
+                question: "Quel pourcentage de batteries de trottinettes sont actuellement recyclées ?",
+                options: ["5%", "25%", "50%", "75%"],
+                correct: 0,
+                explanation: "Seulement 5% des batteries lithium-ion sont recyclées, ce qui représente un énorme problème environnemental."
+            },
+            {
+                question: "Dans quel cas la trottinette électrique a-t-elle un réel bénéfice écologique ?",
+                options: ["Quand elle remplace la marche", "Quand elle remplace le vélo", "Quand elle remplace la voiture", "Dans tous les cas"],
+                correct: 2,
+                explanation: "La trottinette n'a un bénéfice écologique que si elle remplace la voiture. Malheureusement, seulement 15% des trajets remplacent la voiture."
+            },
+            {
+                question: "Combien d'eau faut-il pour extraire une tonne de lithium ?",
+                options: ["5 000 litres", "50 000 litres", "500 000 litres", "5 millions de litres"],
+                correct: 2,
+                explanation: "L'extraction du lithium nécessite environ 500 000 litres d'eau par tonne, ce qui a un impact majeur sur les écosystèmes."
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let selectedAnswer = null;
+
+        function renderQuiz() {
+            const container = document.getElementById('quizContainer');
+            
+            if (currentQuestion >= quizQuestions.length) {
+                // Quiz terminé
+                const percentage = (score / quizQuestions.length) * 100;
+                const isExcellent = percentage >= 80;
+                
+                container.innerHTML = `
+                    <div class="quiz-score">
+                        <div class="score-circle ${isExcellent ? 'excellent' : 'good'}">
+                            ${score}/${quizQuestions.length}
+                        </div>
+                        <h2>Quiz terminé !</h2>
+                        <p style="margin: 20px 0; font-size: 1.1rem;">
+                            ${isExcellent 
+                                ? "Excellent ! Vous maîtrisez bien le sujet de l'impact environnemental des trottinettes. 🎉"
+                                : percentage >= 60
+                                ? "Pas mal ! Vous avez de bonnes connaissances mais quelques points à approfondir. 👍"
+                                : "Il y a encore des choses à apprendre ! Relisez les sections ci-dessus. 📚"}
+                        </p>
+                        <button onclick="resetQuiz()" style="max-width: 300px; margin: 0 auto;">Recommencer le quiz</button>
+                    </div>
+                `;
+                return;
+            }
+            
+            const q = quizQuestions[currentQuestion];
+            document.getElementById('quizProgress').textContent = `Question ${currentQuestion + 1} sur ${quizQuestions.length}`;
+            
+            let progressHTML = '<div class="progress-bar">';
+            for (let i = 0; i < quizQuestions.length; i++) {
+                let className = 'progress-segment';
+                if (i < currentQuestion) className += ' completed';
+                else if (i === currentQuestion) className += ' current';
+                progressHTML += `<div class="${className}"></div>`;
+            }
+            progressHTML += '</div>';
+            
+            container.innerHTML = `
+                ${progressHTML}
+                <h3 style="margin-bottom: 30px;">${q.question}</h3>
+                <div class="quiz-options" id="quizOptions"></div>
+                <div id="quizExplanation"></div>
+                <div id="quizButton"></div>
+            `;
+            
+            renderOptions();
+        }
+
+        function renderOptions() {
+            const q = quizQuestions[currentQuestion];
+            const optionsContainer = document.getElementById('quizOptions');
+            
+            optionsContainer.innerHTML = q.options.map((option, index) => {
+                let className = 'quiz-option';
+                if (selectedAnswer !== null) {
+                    className += ' disabled';
+                    if (index === q.correct) className += ' correct';
+                    else if (index === selectedAnswer) className += ' incorrect';
+                }
+                
+                return `
+                    <div class="${className}" onclick="selectAnswer(${index})">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>${option}</span>
+                            ${selectedAnswer !== null && index === q.correct ? '<span style="color: #16a34a; font-size: 1.2rem;">✓</span>' : ''}
+                            ${selectedAnswer !== null && index === selectedAnswer && index !== q.correct ? '<span style="color: #dc2626; font-size: 1.2rem;">✗</span>' : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function selectAnswer(index) {
+            if (selectedAnswer !== null) return;
+            
+            selectedAnswer = index;
+            const q = quizQuestions[currentQuestion];
+            
+            if (index === q.correct) {
+                score++;
+            }
+            
+            renderOptions();
+            
+            document.getElementById('quizExplanation').innerHTML = `
+                <div class="explanation">
+                    <strong>Explication :</strong> ${q.explanation}
+                </div>
+            `;
+            
+            const buttonText = currentQuestion < quizQuestions.length - 1 ? "Question suivante" : "Voir le résultat";
+            document.getElementById('quizButton').innerHTML = `
+                <button onclick="nextQuestion()">${buttonText}</button>
+            `;
+        }
+
+        function nextQuestion() {
+            currentQuestion++;
+            selectedAnswer = null;
+            renderQuiz();
+        }
+
+        function resetQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            selectedAnswer = null;
+            renderQuiz();
+        }
+
+        // Initialiser le quiz
+        renderQuiz();
+
+        // Animation au scroll
+        window.addEventListener('scroll', () => {
+            const bars = document.querySelectorAll('.bar-fill');
+            bars.forEach(bar => {
+                const rect = bar.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    bar.style.opacity = '1';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
